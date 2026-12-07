@@ -1,0 +1,17 @@
+PORTFOLIO KAYS HOUSSOY — À LIRE
+
+Le site est un premier modèle personnalisé avec les informations communiquées :
+- Kays Houssoy
+- BTS SIO, option SISR
+- Nexa Digital School
+- E-mail : hsskays@gmail.com
+- Design noir et bleu
+
+IMPORTANT :
+Les éléments non communiqués ne sont pas inventés. Les champs à compléter sont indiqués dans le site.
+Votre CV PDF est inclus sous le nom cv-kays-houssoy.pdf.
+Les trois articles de veille sont des emplacements à compléter avec des articles réels de moins d'un mois.
+La deuxième fiche E5 et la réalisation E6 doivent décrire des travaux réellement effectués.
+Le site n'est pas encore publié.
+
+Pour démarrer : ouvrez le dossier dans Visual Studio Code puis ouvrez index.html avec Live Server ou votre navigateur.

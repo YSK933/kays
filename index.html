@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Kays Houssoy, étudiant en BTS SIO option SISR à Nexa Digital School.">
+  <title>Kays Houssoy | Portfolio BTS SIO SISR</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-mark">KH</span>
+      <span>Kays Houssoy<span class="brand-sub">Portfolio BTS SIO</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <button class="nav-link active" data-onglet="accueil">Accueil</button>
+      <button class="nav-link" data-onglet="cv">CV</button>
+      <button class="nav-link" data-onglet="parcours">Parcours</button>
+      <button class="nav-link" data-onglet="stages">Stages</button>
+      <button class="nav-link" data-onglet="e5">E5</button>
+      <button class="nav-link" data-onglet="e6">E6</button>
+      <button class="nav-link" data-onglet="veille">Veille</button>
+      <button class="nav-link" data-onglet="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="onglet active" id="accueil">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> Étudiant en informatique</p>
+          <h1>Bonjour, je suis<br><span class="accent">Kays Houssoy.</span></h1>
+          <h2>BTS SIO — option SISR</h2>
+          <p class="lead">Étudiant à Nexa Digital School, je découvre et développe mes compétences dans les systèmes informatiques, les réseaux et le support aux utilisateurs.</p>
+          <div class="hero-actions">
+            <button class="primary-button" data-aller="parcours">Découvrir mon parcours <span>↗</span></button>
+            <button class="secondary-button" data-aller="contact">Me contacter</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration informatique décorative">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>kays@portfolio: ~</span></div>
+            <div class="terminal-body">
+              <p><span class="terminal-green">kays@portfolio</span>:<span class="terminal-blue">~</span>$ whoami</p>
+              <p class="terminal-output">Étudiant BTS SIO — SISR</p>
+              <p><span class="terminal-green">kays@portfolio</span>:<span class="terminal-blue">~</span>$ focus</p>
+              <p class="terminal-output">Réseaux • Systèmes • Support</p>
+              <p><span class="terminal-green">kays@portfolio</span>:<span class="terminal-blue">~</span>$ <span class="cursor">▋</span></p>
+            </div>
+          </div>
+          <div class="floating-chip chip-one">NETWORK</div>
+          <div class="floating-chip chip-two">SYS_ADMIN</div>
+        </div>
+      </div>
+      <div class="section-heading">
+        <p class="eyebrow">Mon profil</p><h2>À propos de moi</h2>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span class="card-icon">⌘</span><h3>Ma formation</h3><p>BTS Services Informatiques aux Organisations, option Solutions d'Infrastructure, Systèmes et Réseaux (SISR).</p></article>
+        <article class="info-card"><span class="card-icon">◎</span><h3>Mon établissement</h3><p>Nexa Digital School.</p></article>
+        <article class="info-card"><span class="card-icon">↗</span><h3>Mon objectif</h3><p>Découvrir les métiers de l'infrastructure informatique et construire progressivement mon projet professionnel.</p></article>
+      </div>
+    </section>
+
+    <section class="onglet" id="cv">
+      <div class="page-intro"><p class="eyebrow">Profil professionnel</p><h1>Mon <span class="accent">CV</span></h1><p>Retrouvez ici mon CV au format PDF. Remplacez le fichier exemple par votre CV à jour.</p></div>
+      <div class="document-card">
+        <div class="document-icon">PDF</div><div><h2>CV — Kays Houssoy</h2><p>CV fourni : formation, compétences, langues et expériences professionnelles.</p></div>
+        <a class="primary-button" href="cv-kays-houssoy.pdf" target="_blank" rel="noopener">Ouvrir mon CV ↗</a>
+      </div>
+      <p class="notice">Le CV PDF que vous avez transmis est intégré au portfolio. Pensez à le remplacer si vous le mettez à jour.</p>
+    </section>
+
+    <section class="onglet" id="parcours">
+      <div class="page-intro"><p class="eyebrow">Formation & compétences</p><h1>Mon <span class="accent">parcours</span></h1><p>Cette rubrique sera enrichie au fil de ma formation et de mes apprentissages.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-date">En cours</span><div><h2>BTS SIO — option SISR</h2><p>Nexa Digital School</p><p class="muted">Formation aux services informatiques, avec une orientation vers les systèmes, les réseaux et l'assistance informatique.</p></div></article>
+        <article class="timeline-item"><span class="timeline-date">Juillet 2026</span><div><h2>Baccalauréat général</h2><p>Lycée Eugène Delacroix, Drancy.</p></div></article>
+        <article class="timeline-item"><span class="timeline-date">Juillet 2023</span><div><h2>Brevet des collèges</h2><p>Collège Jacques Jorissen, Drancy.</p></div></article>
+      </div>
+      <div class="section-heading"><p class="eyebrow">Compétences</p><h2>Ce que je développe</h2></div>
+      <div class="skills-grid">
+        <div class="skill"><span>Administration systèmes</span><small>En cours d'acquisition</small></div>
+        <div class="skill"><span>Réseaux informatiques</span><small>En cours d'acquisition</small></div>
+        <div class="skill"><span>Support utilisateur</span><small>En cours d'acquisition</small></div>
+        <div class="skill"><span>Sécurité informatique</span><small>À développer</small></div>
+      </div>
+      <p class="notice">Ne présentez comme maîtrisées que les compétences que vous êtes réellement capable d'expliquer et de démontrer.</p>
+    </section>
+
+    <section class="onglet" id="stages">
+      <div class="page-intro"><p class="eyebrow">Expériences professionnelles</p><h1>Stages & <span class="accent">expériences</span></h1><p>Mes premières expériences m'ont permis de découvrir le monde professionnel, le contact avec le public et le travail en équipe.</p></div>
+      <article class="experience-card"><span class="card-icon">⌕</span><div><span class="tag">Stage de 3e</span><h2>Franprix — Drancy</h2><p><strong>Période :</strong> janvier 2023</p><p>Lors de mon stage de troisième chez Franprix, j'ai découvert le fonctionnement d'un commerce et participé à différentes activités :</p><ul><li>Accueil et orientation des clients.</li><li>Mise en rayon et approvisionnement des produits.</li><li>Travail en équipe dans le respect des procédures.</li></ul><p class="muted">Cette expérience m'a permis de développer mon sens du contact, mon organisation et ma capacité à travailler en équipe.</p></div></article>
+      <article class="experience-card"><span class="card-icon">✳</span><div><span class="tag">Expérience professionnelle</span><h2>Agent saisonnier des espaces verts — Mairie du Blanc-Mesnil</h2><p><strong>Période :</strong> juillet 2026</p><p>Participation aux missions confiées par les services municipaux, travail en équipe, respect des consignes, organisation et ponctualité.</p></div></article>
+    </section>
+
+    <section class="onglet" id="e5">
+      <div class="page-intro"><p class="eyebrow">Épreuve E5</p><h1>Mes <span class="accent">réalisations</span></h1><p>Les fiches ci-dessous suivent les six rubriques demandées dans le guide : contexte, besoin, outils, étapes, preuves et compétences.</p></div>
+      <div class="realisation-list">
+        <article class="realisation-card">
+          <div class="realisation-top"><span class="tag">Réalisation 01</span><span class="tag tag-pending">En cours</span></div>
+          <h2>Création de mon portfolio</h2>
+          <dl>
+            <dt>Contexte</dt><dd>Projet de portfolio réalisé dans le cadre du BTS SIO, module U5.</dd>
+            <dt>Besoin</dt><dd>Présenter mon profil, mon parcours et les compétences que je développe, à destination d'un jury ou de recruteurs.</dd>
+            <dt>Outils</dt><dd>Visual Studio Code, HTML, CSS et JavaScript.</dd>
+            <dt>Étapes</dt><dd>Préparation de la structure du site, création des rubriques, rédaction des contenus, mise en forme et tests d'affichage. La publication reste à effectuer.</dd>
+            <dt>Preuves</dt><dd>À ajouter : captures d'écran du site, fichiers du projet et lien du portfolio publié.</dd>
+            <dt>Compétences</dt><dd>Développer la présence en ligne de l'organisation ; organiser son développement professionnel.</dd>
+          </dl>
+          <div class="proof-placeholder">＋ Ajoutez ici une capture d'écran dans le dossier <code>captures</code>.</div>
+        </article>
+        <article class="realisation-card">
+          <div class="realisation-top"><span class="tag">Réalisation 02</span><span class="tag tag-pending">À compléter</span></div>
+          <h2>Travail pratique réalisé en BTS</h2>
+          <p class="muted">Cette fiche est volontairement laissée en attente : indiquez ici un TP réellement effectué lorsque vous en aurez réalisé un.</p>
+          <dl>
+            <dt>Contexte</dt><dd>À compléter avec le contexte réel du TP.</dd>
+            <dt>Besoin</dt><dd>Quel problème ou besoin fallait-il traiter ?</dd>
+            <dt>Outils</dt><dd>Quels logiciels, matériels ou services avez-vous utilisés ?</dd>
+            <dt>Étapes</dt><dd>Décrivez les principales étapes que vous avez réalisées.</dd>
+            <dt>Preuves</dt><dd>Ajoutez au moins une capture ou un document attestant le travail.</dd>
+            <dt>Compétences</dt><dd>À relier aux compétences du Bloc 1 réellement mobilisées.</dd>
+          </dl>
+        </article>
+      </div>
+      <p class="notice">Le tableau des six compétences du Bloc 1 fourni par votre établissement doit être ajouté ici. Ne cochez une compétence que si une réalisation permet de la justifier.</p>
+    </section>
+
+    <section class="onglet" id="e6">
+      <div class="page-intro"><p class="eyebrow">Épreuve E6</p><h1>Option <span class="accent">SISR</span></h1></div>
+      <article class="content-panel">
+        <h2>Solutions d'Infrastructure, Systèmes et Réseaux</h2>
+        <p>L'option SISR forme à l'administration des systèmes et des réseaux informatiques. Elle permet de développer des compétences liées à l'installation, à la configuration, à la maintenance et à la sécurisation des infrastructures informatiques.</p>
+        <p>Les métiers associés peuvent notamment être technicien systèmes et réseaux, administrateur systèmes et réseaux ou technicien support informatique.</p>
+      </article>
+      <div class="section-heading"><p class="eyebrow">Réalisation</p><h2>Projet à présenter</h2></div>
+      <article class="experience-card"><span class="card-icon">⌁</span><div><span class="tag tag-pending">À définir</span><h2>Une mise en place ou une administration d'infrastructure</h2><p>Une réalisation sera décrite ici lorsqu'un TP ou un projet aura été effectué : objectif, environnement, technologies utilisées, étapes et état d'avancement.</p><p class="muted">État actuel : réalisation non encore renseignée.</p></div></article>
+    </section>
+
+    <section class="onglet" id="veille">
+      <div class="page-intro"><p class="eyebrow">Se tenir informé</p><h1>Veille <span class="accent">technologique</span></h1><p>Ma veille portera sur les systèmes, les réseaux et la cybersécurité, en lien avec l'option SISR.</p></div>
+      <article class="content-panel">
+        <h2>Mon organisation</h2>
+        <p><strong>Sujet :</strong> systèmes, réseaux et cybersécurité.</p>
+        <p><strong>Outil :</strong> Google Alerts.</p>
+        <p><strong>Mots-clés à configurer :</strong> cybersécurité, sécurité réseau, administration systèmes, vulnérabilité informatique, infrastructure réseau.</p>
+        <p class="notice">Ajoutez une capture de vos alertes Google dans le dossier <code>captures</code>, puis remplacez les modèles ci-dessous par trois articles réellement reçus et lus. Le guide demande des articles de moins d'un mois, datés et classés du plus récent au plus ancien.</p>
+      </article>
+      <div class="article-list">
+        <article class="veille-card"><span class="tag tag-pending">Article 1 — à renseigner</span><h2>Titre de l'article</h2><p><strong>Source :</strong> à compléter · <strong>Date :</strong> à compléter</p><p><strong>Lien :</strong> <span class="muted">ajoutez l'URL de l'article</span></p><h3>Résumé</h3><p>Résumez l'article en deux ou trois phrases avec vos propres mots.</p><h3>Intérêt pour un technicien SIO</h3><p>Expliquez en quoi cette information est utile pour un professionnel des systèmes et réseaux.</p></article>
+        <article class="veille-card"><span class="tag tag-pending">Article 2 — à renseigner</span><h2>Titre de l'article</h2><p><strong>Source :</strong> à compléter · <strong>Date :</strong> à compléter</p><p><strong>Lien :</strong> <span class="muted">ajoutez l'URL de l'article</span></p><h3>Résumé</h3><p>Résumez l'article en deux ou trois phrases avec vos propres mots.</p><h3>Intérêt pour un technicien SIO</h3><p>Expliquez en quoi cette information est utile pour un professionnel des systèmes et réseaux.</p></article>
+        <article class="veille-card"><span class="tag tag-pending">Article 3 — à renseigner</span><h2>Titre de l'article</h2><p><strong>Source :</strong> à compléter · <strong>Date :</strong> à compléter</p><p><strong>Lien :</strong> <span class="muted">ajoutez l'URL de l'article</span></p><h3>Résumé</h3><p>Résumez l'article en deux ou trois phrases avec vos propres mots.</p><h3>Intérêt pour un technicien SIO</h3><p>Expliquez en quoi cette information est utile pour un professionnel des systèmes et réseaux.</p></article>
+      </div>
+    </section>
+
+    <section class="onglet" id="contact">
+      <div class="page-intro"><p class="eyebrow">Échangeons</p><h1>Me <span class="accent">contacter</span></h1><p>Pour toute question concernant mon parcours ou une opportunité dans le domaine informatique, vous pouvez me contacter par e-mail.</p></div>
+      <div class="contact-card"><div class="contact-symbol">@</div><div><p class="eyebrow">Adresse e-mail</p><h2>hsskays@gmail.com</h2><a href="mailto:hsskays@gmail.com">M'envoyer un e-mail ↗</a></div></div>
+      <div class="content-panel"><h2>Autres liens professionnels</h2><p>LinkedIn : à ajouter si vous disposez d'un profil.</p><p>GitHub : à ajouter si vous utilisez un dépôt pour votre portfolio.</p><p>Localisation : Drancy.</p></div>
+      <p class="notice">Pour protéger votre vie privée, ne publiez pas votre adresse postale, votre date de naissance ou votre numéro de téléphone personnel.</p>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Kays Houssoy</span><span>BTS SIO — Option SISR · Nexa Digital School</span></footer>
+</body>
+</html>
